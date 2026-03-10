@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+</head>
+<body>
+    <h2>TIC TAC TOE</h2>
+    <div id="game">
+    <button onclick="play(this,0)"></button>
+    <button onclick="play(this,1)"></button>
+    <button onclick="play(this,2)"></button><br><br>
+    <button onclick="play(this,3)"></button>
+    <button onclick="play(this,4)"></button>
+    <button onclick="play(this,5)"></button><br><br>
+    <button onclick="play(this,6)"></button>
+    <button onclick="play(this,7)"></button>
+    <button onclick="play(this,8)"></button><br><br>
+    </div>      
+<h3 id="result">Player X Turn</h3>
+</body>
+<script>
+    let player="X";
+    let board=["","","","","","","","","",""];
+    let gameover=false;
+    function play(button,index){
+        if (board[index]==""&& gameover == false){
+            board[index]=player;
+            button.innerHTML = player;
+            if(win()){
+                document.getElementById("result").innerHTML = player + "win";
+                gameover = true;
+                return;
+
+            }
+            if (player == "x"){
+                player = "o";
+            }else{
+                player ="x"
+            }
+            document.getElementById("result").innerHTML=player + "turn";
+        }
+    }
+    function win(){
+        if(board[0]== player && board[1]== player && board[2]== player ) return true ;
+        if(board[3]== player && board[4]== player && board[5]== player ) return true ;
+        if(board[6]== player && board[7]== player && board[8]== player ) return true ;
+        if(board[0]== player && board[3]== player && board[6]== player ) return true ;
+        if(board[1]== player && board[4]== player && board[7]== player ) return true ;
+        if(board[2]== player && board[5]== player && board[8]== player ) return true ;
+        if(board[0]== player && board[4]== player && board[8]== player ) return true ;
+        if(board[2]== player && board[4]== player && board[6]== player ) return true ;
+        return false;
+    }
+
+    
+</script>
+</html>

@@ -1,0 +1,29 @@
+.gallery{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 0;
+    row-gap: 5px;
+    
+}
+h1{
+    text-align: center;
+    font-size:larger;
+    color: blueviolet;
+}
+.gallery img{
+    width: 200px;
+    height: 150px;
+}
+.pic{
+    text-align: center;
+    color: red;
+    font-size: large;
+    font-family: sans-serif;
+    padding: 15px;
+}
+@media(max-width:768px){
+    .gallery{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+    }
+}

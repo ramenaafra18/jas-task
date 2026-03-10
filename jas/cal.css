@@ -1,0 +1,32 @@
+.body{
+    justify-content: center;
+    max-width: fit-content;
+}
+.Calender{
+    display: grid;
+    text-align:center;
+    font-size: larger;
+    font-weight: bolder;
+    color:crimson;
+}
+.month{
+    text-align:center;
+    font-style: oblique;
+
+}
+.weeks{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    padding: 15px;
+    border: 1px solid black;
+    text-align: center;
+
+
+}
+.dates{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    padding: 15px;
+    border: 1px solid black;
+    text-align: center;
+}

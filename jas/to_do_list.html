@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+</head>
+<body>
+    <h2>TO DO LIST</h2>
+
+    <ul id="ToDo"></ul>
+    <div>
+        <input  id ="work" type="text" placeholder="add task">
+        <button id="submit">Add Task</button>
+    </div>
+    <h3>COMPLETED</h3>
+    <ul id="done"></ul>
+</body>
+        <script>
+            let element=document.getElementById("submit")
+            let addtask=document.getElementById("work")
+            let todo=document.getElementById("ToDo")
+            let done=document.getElementById("done")
+            let list=new Array()
+            submit.addEventListener("click",(event)=>{
+                if(work.value!=''){
+                   list.push(work.value)
+                   ToDo.innerHTML+='<li id="'+(list.length-1)+'"><button onclick="comp('+(list.length-1)+')">'+work.value+' </button> </li>'
+                   work.value='';
+            
+                }
+              });
+              function comp(id){
+                done.innerHTML+='<li>'+list[id]+'</li>';
+                document.getElementById(id).style.display="none"
+              }
+                
+            
+        </script>
+
+</html>

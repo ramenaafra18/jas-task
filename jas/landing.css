@@ -1,0 +1,27 @@
+.hi{
+    background-color: lightpink;
+}
+.section{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin: 0px 200px 100px;
+    background-color: lightcoral;
+    
+}
+.section img{
+    height: 250px;
+    width: 200px;
+}
+.section button{
+    height: 20px;
+    width: 80px;
+    color: red;
+    border-radius: 5px;
+
+}
+.section .text{
+    font-weight: bolder;
+    color: black;
+    text-align:start;
+    padding: 50px;
+}
